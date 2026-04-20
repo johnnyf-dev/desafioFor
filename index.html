@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<!--FLUXOGRAMA DE DADOS
+     ↓ Carregamento da página
+   → Renderiza input, botão, parágrafo e div de sugestões
+   → Usuário digita → dispara evento 'input'
+   → Usuário clica no botão → chama função cliqueBotao() -->
+
+<html lang='pt-BR'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Agenda Contatos</title>
+    <link rel="stylesheet" href="styles.css">
+
+        
+    
+</head>
+<body>
+    <h1>Pesquisa de contatos</h1>
+    <!-- Campo de busca -->
+    <input id="search" placeholder="Digite o nome do contato" type="text">
+    <!-- Parágrafo para mostrar resultado -->
+    <p></p>
+    <!-- Botão para procurar contato -->
+    <button onclick="cliqueBotao()">Procurar Contato</button>
+    <!-- Div para mostrar sugestões de autocomplete -->
+    <div id="suggestions" class="suggestions"></div>
+
+    <script src="scripts.js"></script>
+        
+    
+</body>
+
+</html>
+<!-- 
+      ██╗      ███████╗      ██████╗ 
+      ██║      ██╔════╝      ██╔══██╗
+      ██║      █████╗        ██║  ██║
+ ██   ██║      ██╔══╝        ██║  ██║
+ ╚█████╔╝      ██║           ██████╔╝
+  ╚════╝       ╚═╝           ╚═════╝ 
+
+Johnny F. Dev
+
+
+ -->

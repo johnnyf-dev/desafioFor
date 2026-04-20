@@ -1,0 +1,95 @@
+/* FLUXOGRAMA DE DADOS
+↓ Define estilo base (fundo azul clarinho, fonte Comic Neue)
+   → Remove sublinhado de links/botões
+   → Configura botão com efeito 3D
+   → Estiliza caixa de sugestões centralizada com borda branca
+   → Responsividade mobile first */
+
+/* Fonte */
+body {
+  font-family: "Comic Neue", "Comic Sans MS", cursive, sans-serif;
+  background-color: #e6f2ff; /* azul clarinho */
+  margin: 0;
+  padding: 20px;
+  color: #003366; /* azul escuro para contraste */
+  text-align: center; /* centraliza textos e elementos */
+}
+
+/* Remove sublinhado de links e botões */
+button, a {
+  text-decoration: none;
+}
+
+/* Botão com efeito 3D */
+button {
+  background-color: #ff9933; /* laranja que contrasta bem com azul */
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px #cc7a29; /* sombra para efeito 3D */
+  cursor: pointer; /* mãozinha */
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+/* Efeito ao passar o mouse */
+button:hover {
+  background-color: #ff8000;
+  box-shadow: 0 2px #cc7a29;
+  transform: translateY(2px); /* dá sensação de clique */
+}
+
+/* Caixa de sugestões centralizada */
+.suggestions {
+  border: 1px solid #fff; /* borda discreta e branca */
+  max-height: 150px;
+  overflow-y: auto;
+  background: #fff;
+  width: 250px;
+  margin: 10px auto; /* centraliza horizontalmente */
+  border-radius: 6px;
+  text-align: left; /* texto alinhado à esquerda dentro da caixa */
+}
+
+.suggestions div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggestions div:hover {
+  background: #eee;
+}
+
+/* Responsividade mobile first */
+input, p, button {
+  width: 100%;
+  max-width: 300px;
+  margin: 10px auto;
+  display: block;
+}
+
+/* Ajustes para telas maiores */
+@media (min-width: 768px) {
+  body {
+    padding: 40px;
+  }
+  input, p, button, .suggestions {
+    max-width: 400px;
+  }
+}
+
+h1{
+    text-align: center;
+}
+/* 
+      ██╗      ███████╗      ██████╗ 
+      ██║      ██╔════╝      ██╔══██╗
+      ██║      █████╗        ██║  ██║
+ ██   ██║      ██╔══╝        ██║  ██║
+ ╚█████╔╝      ██║           ██████╔╝
+  ╚════╝       ╚═╝           ╚═════╝ 
+
+Johnny F. Dev
+ */
