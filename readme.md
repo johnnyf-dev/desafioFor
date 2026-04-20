@@ -8,6 +8,7 @@
 A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara.
 
 🚀 Deploy
+
     👉 Link do Projeto Rodando: [https://johnnyf-dev.github.io/desafioFor/]
 
 🛠️ Tecnologias Utilizadas
@@ -42,33 +43,51 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
 
    scripts.js → Lógica de busca e autocomplete
 
+
 🔄 Fluxograma da Lógica
 
 📑 index.html
 
 ↓ Carregamento da página
+
    → Renderiza input, botão, parágrafo e div de sugestões
+
    → Usuário digita → dispara evento 'input'
+
    → Usuário clica no botão → chama função cliqueBotao()
+
 
 ⚙️ scripts.js
 
 ↓ Definição do array de contatos
+
    → Evento 'input' no campo de busca
+
        → Filtra contatos que contêm o texto digitado
+
        → Mostra sugestões centralizadas com borda branca
+
        → Usuário clica na sugestão → preenche input
+
    → Botão "Procurar Contato" → função cliqueBotao()
+
        → Loop for percorre array
+
            → Se encontrar → mostra "Encontrei o nome"
+
            → Se não encontrar → mostra "Nome não encontrado"
+
 
 🎨 styles.css
 
 ↓ Define estilo base (fundo azul clarinho, fonte Comic Neue)
+
    → Remove sublinhado de links/botões
+
    → Configura botão com efeito 3D e cursor de mãozinha
+
    → Estiliza caixa de sugestões centralizada com borda branca
+   
    → Responsividade mobile first
 
 👨‍💻 Autor
