@@ -1,11 +1,14 @@
 📘 Projeto Agenda de Contatos
+
+
 ✨ Sobre o Projeto
+
     Este projeto é uma Agenda de Contatos com busca e autocomplete.
     Ele foi desenvolvido com foco em simplicidade, responsividade e boas práticas.
 A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara.
 
 🚀 Deploy
-    👉 Link do Projeto Rodando: []
+    👉 Link do Projeto Rodando: [https://johnnyf-dev.github.io/desafioFor/]
 
 🛠️ Tecnologias Utilizadas
    🖥️ HTML5 → Estrutura da página
@@ -32,6 +35,7 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
       Esses recursos garantem um código limpo, eficiente e fácil de manter.
 
 📂 Estrutura de Arquivos
+
    index.html → Estrutura principal da aplicação
 
    styles.css → Estilos visuais e responsividade
@@ -68,13 +72,5 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
    → Responsividade mobile first
 
 👨‍💻 Autor
-Assinatura ASCII:
-
-      ██╗      ███████╗      ██████╗ 
-      ██║      ██╔════╝      ██╔══██╗
-      ██║      █████╗        ██║  ██║
- ██   ██║      ██╔══╝        ██║  ██║
- ╚█████╔╝      ██║           ██████╔╝
-  ╚════╝       ╚═╝           ╚═════╝ 
 
 Johnny F. Dev
