@@ -19,7 +19,9 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
    ⚙️ JavaScript (ES6) → Lógica de busca e autocomplete
 
 📌 Principais Recursos de JavaScript
+
    No desenvolvimento foram aplicados recursos modernos e essenciais da linguagem:
+
 
       🔄 Eventos (addEventListener) → para capturar a digitação do usuário e cliques no botão.
 
@@ -37,6 +39,7 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
 
 📂 Estrutura de Arquivos
 
+
    index.html → Estrutura principal da aplicação
 
    styles.css → Estilos visuais e responsividade
@@ -45,6 +48,7 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
 
 
 🔄 Fluxograma da Lógica
+
 
 📑 index.html
 
@@ -58,6 +62,7 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
 
 
 ⚙️ scripts.js
+
 
 ↓ Definição do array de contatos
 
@@ -80,6 +85,7 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
 
 🎨 styles.css
 
+
 ↓ Define estilo base (fundo azul clarinho, fonte Comic Neue)
 
    → Remove sublinhado de links/botões
@@ -87,9 +93,11 @@ A ideia é oferecer uma experiência fluida, com destaque visual e lógica clara
    → Configura botão com efeito 3D e cursor de mãozinha
 
    → Estiliza caixa de sugestões centralizada com borda branca
-   
+
    → Responsividade mobile first
 
+
 👨‍💻 Autor
+
 
 Johnny F. Dev
